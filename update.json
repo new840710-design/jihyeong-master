@@ -1,0 +1,29 @@
+{
+ "version": "48.0",
+ "build": 48,
+ "display": "2.4",
+ "file": "지형마스터_배포.zip",
+ "size": 87081172,
+ "sha256": "2d5e4beeb3ed2984f603d1c664f065eee6090f06c174f32b69c61e06b1739dc0",
+ "date": "2026-12-03",
+ "notes": [
+  "토목설계·기타 창의 '결과 폴더' 칸 없앰 - 결과는 늘 결과 폴더\\날짜_사업명\\번호_분석명(바꾸기는 [설정]·[폴더 변경…])",
+  "공사비 산출 내역서: [줄 추가…]·[줄 삭제]·[직접 넣은 줄…](고치기·삭제·순서) - 작업 파일에 저장",
+  "공사비 산출: [저감대책 가져오기] - 침투트렌치·침투측구·침투통·투수성 포장을 단면대로 세부 공종(터파기·쇄석·부직포·유공관 …)으로",
+  "배포 파일 용량 줄임(PDF 읽기의 중국어·일본어 문자표 뺌 - 한글은 그대로)",
+  "고침: 2.3에서 저감대책 등 그림이 들어간 보고서가 'buffer_rgba' 오류로 안 만들어지던 것",
+  "(2.3) 결과 이름 고정·순번, 작업 파일에 결과 함께, 닫을 때 저장 물음"
+ ],
+ "sig": "710810f40092d5ced3263aceb0a8e39e4a7746cb7c3fb70ffc7c5829ac3c143a432c3d8ea41321f6c74bfdd464d6a5c680e956254df0d597c2e0b925eaabb806",
+ "data": {
+  "jeju": {
+   "file": "제주보전지구.npz",
+   "date": "202611",
+   "size": 29631626,
+   "sha256": "0bf80ea29263771ae1c8c633d33502cd5e7ac39ae15dd47f219663298403db00",
+   "sig": "1115c2a1540f6442d1b801b5d41a9d15702e323e306a2ab960d4dae76fbc6b7545f0f09b8e8617882c8ad3f6b9bece465016b6bbf6cae3391107f67d1a7e3404",
+   "url": "https://raw.githubusercontent.com/new840710-design/jihyeong-master/release/jeju-conservation.npz"
+  }
+ },
+ "url": "https://raw.githubusercontent.com/new840710-design/jihyeong-master/release/jihyeong-master-latest.zip"
+}
